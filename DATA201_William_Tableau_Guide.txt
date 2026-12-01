@@ -1,0 +1,9 @@
+﻿# Tableau dashboard
+
+Export the last result as `william_budget_by_city.csv` with headers. Each row represents one city and one budget. In Tableau, load the CSV, set the data source to Extract, and format `within_budget_share` as Percentage (one decimal). It is already a fraction.
+
+**Sheet 1 — Listings within budget.** Put `city` on Rows and `MIN(within_budget)` on Columns. Show bar-end labels. Add the numeric field `budget_usd` as a discrete, single-value filter; default to 150 and hide the All option. Apply it to this sheet only. In the tooltip include `MIN(total_listings)` and `MIN(within_budget_share)`.
+
+**Sheet 2 — Share within budget.** Put `budget_usd` on Columns as a continuous number and `MIN(within_budget_share)` on Rows. Choose Line, color by city, and fix the percentage axis from 0% to 100%. Place the two sheets together and set Sheet 1 to Use as Filter with a dashboard filter action mapping only `city_id` to `city_id` on Sheet 2. Set clearing the selection to Show all values. Choosing a city's bar should retain all four price points.
+
+**Demo check.** Verify four rows per city. Within each city, the total listing count should stay constant across budgets, and the within-budget count should never decrease. At $150, counts should match Advanced 1. Compare the $150–$200 increase in share to Advanced 4. Save as `William_Budget_by_City.twbx` with the extract included; ask Eleanor to open it from a separate computer.
