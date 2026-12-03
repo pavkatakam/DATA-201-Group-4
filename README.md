@@ -191,7 +191,7 @@ Each member wrote 2 basic and 5 advanced queries. Full SQL code, result screensh
 | 2. Availability & Neighborhood Pricing | Pavani | Availability tiers by city · Top 10 priciest neighbourhoods (click a tier to filter) |
 | 3. Reviews & Licensing | Eleanor | Reviews per year by city · Average nightly price by license status (click a city to filter) |
 
-To refresh an extract against your own database, MySQL must be running with the `group_project` database loaded (see Setup). For the presentation, use **Window → Presentation Mode** (F7).
+To refresh an extract against your own database, MySQL must be running with the `group_project` database loaded (see Setup).
 
 ---
 
