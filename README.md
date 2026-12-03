@@ -4,7 +4,7 @@ A MySQL database and SQL analysis of Airbnb listings and guest reviews in **Los 
 
 **Course:** DATA 201 – Database Technologies for Data Intelligence Applications (Fall 2026)
 
-**Team members:** Eleanor N · Gulinigaer (Gulina) T · Pavani K · Zhirui (William) Y
+**Team members:** Eleanor N. · Gulinigaer (Gulina) T. · Pavani K. · Zhirui (William) Y.
 
 ---
 
